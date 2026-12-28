@@ -1,40 +1,82 @@
-<!DOCTYPE html>
+<!doctype html>
 <html>
   <head>
     <title>TrackApp - Support</title>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="../styles/main.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="5bd0afc7-cf0d-4071-8079-fb7b3c006fe9" type="text/javascript"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="../styles/main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      id="Cookiebot"
+      src="https://consent.cookiebot.com/uc.js"
+      data-cbid="5bd0afc7-cf0d-4071-8079-fb7b3c006fe9"
+      type="text/javascript"
+    ></script>
   </head>
   <body>
-    <header>
-      <nav class="page-header">
-          <a href="../index.html">Home</a>
-          <div class="nav-header">
-            <a href="./privacy-policy.html">Privacy Statement</a>
-            <span>|</span>
-            <a href="./terms-of-service.html">Terms of Service</a>
-            <span>|</span>
-            <a class="header-link current-page">Support</a>
-          </div>
-      </nav>
-    </header>
-    <div class="container">
-      <h1>TrackApp Support</h1>
+    <div class="policy-container">
+      <h1>TrackApp - Support</h1>
       <p>
-        If you need any support with using TrackApp, or have any questions please
-        email us at:
+        If you need any support with using TrackApp, or have any questions
+        please email us at:
         <a href="mailto:adam.kuhn.dev@gmail.com">adam.kuhn.dev@gmail.com</a>
       </p>
-      <p>Or fill out this <a href="https://docs.google.com/forms/d/e/1FAIpQLSf36WX5HIZJwURWSHRi7UfEwSzIgQtVgd2rhHKLC801_CJWVg/viewform?usp=header">Google form</a>.
+      <p>
+        Or fill out this
+        <a
+          href="https://docs.google.com/forms/d/e/1FAIpQLSf36WX5HIZJwURWSHRi7UfEwSzIgQtVgd2rhHKLC801_CJWVg/viewform?usp=header"
+          >Google form</a
+        >.
       </p>
-    </div>    
-    <footer>
-      <p>&#169;	TrackApp 2025</p>
+    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <img
+              class="footer-img"
+              src="../styles/images/Logo.png"
+              width="200px"
+              alt="TrackApp logo"
+            />
+            <p class="footer-description">
+              Your workouts. Your data. Your progress. A simpler way to keep
+              track of your training.
+            </p>
+          </div>
+
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="../index.html#features">Features</a>
+            <a href="../index.html#screenshots">App preview</a>
+            <a href="../index.html#faq">FAQ</a>
+            <a href="./privacy-policy.html">Privacy Policy</a>
+            <a href="./terms-of-service.html">Terms of Service</a>
+            <a href="./support.html">Support</a>
+            <a
+              href="https://apps.apple.com/us/app/trackapp/id6754396127"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              App Store
+            </a>
+          </nav>
+        </div>
+
+        <div class="copyright">
+          © <span id="year"></span> TrackApp. All rights reserved.
+        </div>
+      </div>
     </footer>
+
+    <script>
+      // AUTOMATIC COPYRIGHT YEAR
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
   </body>
 </html>
